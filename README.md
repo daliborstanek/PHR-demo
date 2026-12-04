@@ -21,24 +21,24 @@ Tier systém semen: Semena jsou rozdělena do několika úrovní podle vzácnost
 - Finální semeno (Summit Seed)
 
 ### Cíle hráče
-Hlavní cíl: Získat poslední semeno
+- Hlavní cíl: Získat poslední semeno
 
-Vedlejší cíle: Získat nejlepší nástroje a zrychlit čas růstu
+- Vedlejší cíle: Získat nejlepší nástroje a zrychlit čas růstu
 
 ### Popis audiovizuálu
-Vizuál: 2D Pixel Art
+- Vizuál: 2D Pixel Art
 
-Hudba: Chill, lo-fi hudba
+- Hudba: Chill, lo-fi hudba
 
-Zvukové efekty : Uspokojivé zvuky, mírné ASMR
+- Zvukové efekty : Uspokojivé zvuky, mírné ASMR
 
 ### Chystané použité technologie
-Herní engine: Godot Engine
+- Herní engine: Godot Engine
 
-Programovací jazyk: GDScript
+- Programovací jazyk: GDScript
 
-Pomoc od AI na programování samotných funkcí hry
+- Pomoc od AI na programování samotných funkcí hry
 
 ### Hypotézy
-Hypotéza 1 (Gamedesign / Hratelnost)
-Hypotéza 2 (Trh / Cílová skupina)
+- Hypotéza 1 (Gamedesign / Hratelnost)
+- Hypotéza 2 (Trh / Cílová skupina)
