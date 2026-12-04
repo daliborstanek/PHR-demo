@@ -1,47 +1,43 @@
 # Seed to Summit
 
 ### Popis
-Cíl hry bude se dostat k poslední rostlině, která bude těžší a dražší získat. Získá se tím, že hráč bude sázet a prodávat rostliny a vydělávat si na lepší.
+Hra o sázení semen a prodávání sklizených plodů
 
 ### Funkčnost a možnosti
-Sázení a péče: Hráč připravuje půdu, sází semena, zalévá je a skízí hotové plodiny.
+- Hráč bude připravovat půdu sázet semena
 
-Prodej a trh: Sklizené plody i přebytečná semena lze prodávat. Hráč vyhodnocuje, co se mu vyplatí zasadit a co rovnou prodat.
+- Sklizené plody bude hráč prodávat a kupovat si lepší
 
-Vylepšování: Možnost dokupovat větší plochu pole, lepší konve/nářadí (rychlejší práca) nebo automatické zavlažování.
+- Hráč bude schopný si koupit lepší nástroje
 
 Tier systém semen: Semena jsou rozdělena do několika úrovní podle vzácnosti a ceny:
 
-- Běžná – rychlý růst, nízký zisk.
+- Běžná
 
-- Pokročilá – delší růst, vyšší investice i zisk.
+- Pokročilá
 
 - Epická & Mytická – vysoká cena, náročnější péče.
 
-- Finální semeno (Summit Seed) – extremně drahý cílový předmět.
+- Finální semeno (Summit Seed)
 
 ### Cíle hráče
-Hlavní cíl: Získat dostatek peněz a zakoupit finální, nejdražší semeno hry.
+Hlavní cíl: Získat poslední semeno
 
-Vedlejší cíle: Odemknout všechny dostupné druhy plodin, plně vylepšit farrmu a optimalizovat čas růstu.
+Vedlejší cíle: Získat nejlepší nástroje a zrychlit čas růstu
 
 ### Popis audiovizuálu
-Čistá a přehledná 2D pixel art grafika.
+Vizuál: 2D Pixel Art
 
-Teplá, živá barevná paleta vyvolávající dpočinkovou atmosféru.
+Hudba: Chill, lo-fi hudba
 
-Jasná změna jednotlivých fází růstu plodin.
-
-Hudba: Jemný, akustický lo-fi nebo chillhopový soundtrack na pozadí, který hráče nestresuje při opakujících se činnostech.
-
-Zvukové efekty : Uspokojivé zvuky závislé na akci – křupavé zvuky okopávání, jemné šplouchání vody při zalévání, cinkání mincí při prodeji a zvuk úspěšné sklizně.
+Zvukové efekty : Uspokojivé zvuky, mírné ASMR
 
 ### Chystané použité technologie
-Herní engine: Godot Engine.
+Herní engine: Godot Engine
 
-Programovací jazyk: GDScript.
+Programovací jazyk: GDScript
 
-A občasná konzultace s AI na programování pokročilých systémů.
+Pomoc od AI na programování samotných funkcí hry
 
 ### Hypotézy
 Hypotéza 1 (Gamedesign / Hratelnost)
